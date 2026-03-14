@@ -1,0 +1,28 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: #121212;
+  color: #e0e0e0;
+  font-family: Arial, Helvetica, sans-serif;
+
+}
+
+main {
+  background-color: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+}
+
+#clock {
+  font-family: monospace;
+  color: #00d4ff;
+  font-size: 48px;
+  font-weight: 700;
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.2);
+}
